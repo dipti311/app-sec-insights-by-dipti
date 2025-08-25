@@ -1,0 +1,57 @@
+# 🧩 Software Composition Analysis (SCA)
+
+This folder contains insights, findings, and remediation strategies related to Software Composition Analysis (SCA). It focuses on identifying and mitigating risks from third-party dependencies, including known vulnerabilities (CVEs), license compliance issues, and outdated packages.
+
+## 📌 Purpose
+
+To document and share:
+- Real-world SCA findings across Python, Node.js, and other ecosystems
+- Mitigation strategies and patching workflows
+- Tool configurations and scan outputs (e.g., Snyk, OWASP Dependency-Check, GitHub Dependabot)
+- Compliance rationales for audit readiness
+
+## 📂 Folder Structure
+sca/
+├── findings/
+│   ├── CVE-2023-XXXXX.md
+│   ├── CVE-2024-YYYYY.md
+│   └── summary-table.csv
+│
+├── remediation/
+│   ├── patch-guides/
+│   │   ├── python-patches.md
+│   │   └── node-upgrades.md
+│   ├── risk-acceptance-notes.md
+│   └── false-positive-log.md
+│
+├── tools/
+│   ├── snyk-config.yaml
+│   ├── dependency-check-report.json
+│   └── sbom-cyclonedx.xml
+│
+├── compliance/
+│   ├── license-review.md
+│   ├── audit-evidence-tracker.xlsx
+│   └── rationale-notes.md
+│
+└── README.md
+
+## 🛠️ Tools Used
+
+- [Snyk](https://snyk.io/)
+- [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/)
+- [GitHub Dependabot](https://docs.github.com/en/code-security/supply-chain-security/keeping-your-dependencies-updated-automatically)
+- [CycloneDX](https://cyclonedx.org/) for SBOM generation
+
+## ✅ Contribution Guidelines
+
+If you'd like to contribute:
+- Use clear naming conventions for CVE files (`CVE-YYYY-NNNN`)
+- Include remediation steps and references
+- Avoid uploading proprietary or sensitive data
+
+## 📬 Contact
+
+For questions, feedback, or collaboration, feel free to reach out via GitHub Issues or connect with me on [LinkedIn](https://www.linkedin.com/in/dipti-mishra-724928202/).
+
+---
